@@ -1,5 +1,5 @@
-* Home
-* Android App
-* Arduino Nano
-* OLED Screen
-* Bluetooth Module
+* [Home](https://github.com/zaneshreve/ece387final/wiki/home)
+* [Android App](https://github.com/zaneshreve/ece387final/wiki/android-app)
+* [Arduino Nano](https://github.com/zaneshreve/ece387final/wiki/arduino-nano)
+* [OLED Screen](https://github.com/zaneshreve/ece387final/wiki/oled-screen)
+* [Bluetooth Module](https://github.com/zaneshreve/ece387final/wiki/bluetooth-module)
