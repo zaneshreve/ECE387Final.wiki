@@ -1,1 +1,2 @@
-Welcome to the ECE387Final wiki!
+# Arduino Nano/Android Smartwatch
+
