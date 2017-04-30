@@ -4,4 +4,4 @@
 * [OLED Screen](https://github.com/zaneshreve/ece387final/wiki/oled-screen)
 * [Bluetooth Module](https://github.com/zaneshreve/ece387final/wiki/bluetooth-module)
 * [Code Development](https://github.com/zaneshreve/ece387final/wiki/code-development)
-* [Libraries Used](https://github.com/zaneshreve/ece387final/wiki/code-devlopment#libraries-used)
+  * [Libraries Used](https://github.com/zaneshreve/ece387final/wiki/code-devlopment#libraries-used)
