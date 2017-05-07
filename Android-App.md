@@ -1,6 +1,6 @@
 # The Application
 
-An Android application was developed for use in this project; the app was developed completely in Android Studio. 
+An Android application was developed for use in this project; the app was developed completely in Android Studio, a free software published by Google.
 
 ## Bluetooth
 The app needed to communicate with the watch via Bluetooth communications, and this was able to be accomplished by using Android's Bluetooth capability. The support pages for Android Developers has many tutorials, including one that explains how to locate nearby Bluetooth devices, connect with them, and establish communication between the device and an application. Taking what was learned in this tutorial, I was able to strip away many of the features that were deemed unnecessary and ended up with a slimmed down framework for connecting to the HC-06 Bluetooth module housed in the watch. 
