@@ -5,7 +5,7 @@ Using available off-the-shelf components and open-source software, I created a s
 ## Components Used
 Arduino Nano  
 0.96" OLED Screen (I2C communication)  
-HC-05 Bluetooth Slave Module  
+HC-06 Bluetooth Slave Module  
 Piezo element  
 
 ## State Diagram
