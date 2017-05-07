@@ -1,1 +1,9 @@
 # The Application
+
+An Android application was developed for use in this project; the app was developed completely in Android Studio. 
+
+## Bluetooth
+The app needed to communicate with the watch via Bluetooth communications, and this was able to be accomplished by using Android's Bluetooth capability. The support pages for Android Developers has many tutorials, including one that explains how to locate nearby Bluetooth devices, connect with them, and establish communication between the device and an application. Taking what was learned in this tutorial, I was able to strip away many of the features that were deemed unnecessary and ended up with a slimmed down framework for connecting to the HC-06 Bluetooth module housed in the watch. 
+
+## Features
+The app has only two different screens (called "views" in Android); the screen that greets the user when they open the app is a connection screen that shows the Bluetooth device that was paired with the phone most recently. (Pairing is different than connecting, and pairing is best done in the Settings app.) A "Connect" button begins the handshake between the app and the watch, and a pop-up message lets the user know when the devices have been connected. The screen then changes to an app selection screen, which allows the user of the app to select (using checkboxes) which apps they would like to receive notifications about from their watch. The list of apps is hard-coded as the apps that are most likely to give notifications that a smartwatch wearer would care about, but the list allows the user more freedom in which apps are most important to them.
