@@ -15,4 +15,4 @@ Adafruit LiPo Charger Module
 The functioning of the watch can be best understood by examining its state diagram. 
 ![State Diagram](https://github.com/zaneshreve/ECE387Final/blob/master/Pics/StateDiagram.png)
 
-The boolean variables timeRecd, notifRecd, and notifClrd are all flag variables that control the changing of states. The two functions displayTime() and displayNotification() determine what happens on the OLED screen. More about the code can be read about [here](https://github.com/zaneshreve/ECE387Final/code#development).
+The boolean variables timeRecd, notifRecd, and notifClrd are all flag variables that control the changing of states. The two functions displayTime() and displayNotification() determine what happens on the OLED screen. More about the code can be read about [here](https://github.com/zaneshreve/ECE387Final/code-development).
