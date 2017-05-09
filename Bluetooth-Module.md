@@ -1,5 +1,6 @@
 # The Communication
 ![HC-06 Bluetooth](https://github.com/zaneshreve/ECE387Final/blob/master/Pics/hc06.jpg)
+
 To communicate between the Arduino and the Android app, an HC-06 Bluetooth module was used. It was simple enough to interface this module with the Arduino, as it makes use of Serial communication (accomplished via SoftwareSerial). Next, it was time to actually communicate. Initially, this proved difficult, as I struggled to have the HC-06 show up as a discoverable Bluetooth device on my phone. After extensive internet searching and resetting a few default settings on my phone, I was able to discover and pair with the HC-06. Examples from the Android Developers API were followed and tweaked to allow the homemade app to establish connection with the Bluetooth module. Once this was accomplished, it became a matter of deciding how best to use this communication bridge. 
 
 ## Payloads
