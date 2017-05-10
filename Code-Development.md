@@ -19,3 +19,5 @@ Inside of the states, the displayTime() and displayNotification() methods are ca
 
 
 ## Libraries Used
+
+As mentioned elsewhere in this wiki, I made use of Adafruit's library for the OLED screen. This library is called 
