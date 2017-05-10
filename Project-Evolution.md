@@ -8,5 +8,6 @@ The code was successfully uploaded to a Nano, and worked when powered via USB. I
 
 Thinking I had burned up my components, I desoldered everything from the Nano and hooked up the modules to my Uno once more. Thankfully, I was able to get the project functioning back the way it was supposed to. In this way, I failed my original expectation of having a small form factor that could actually be worn as a watch. Though the system works, it is not really embedded in any way. 
 
-The finished product is shown here:
+The finished product is shown here on the Uno:  
+
 ![Finished Project](https://github.com/zaneshreve/ECE387Final/blob/master/Pics/IMG_20170509_214931977.jpg)
