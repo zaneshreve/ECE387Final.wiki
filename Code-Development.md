@@ -22,4 +22,6 @@ Inside of the states, the displayTime() and displayNotification() methods are ca
 
 As mentioned elsewhere in this wiki, I made use of Adafruit's library for the OLED screen. This library is called Adafruit_SSD1306. Also needing to be included to allow the usage of this library was Adafruit_GFX. Arduino's built-in Wire and SPI libraries were needed as well in order for the Adafruit_SSD1306 library to function.
 
-This library allowed me to interface with the 
+This library allowed me to interface with the OLED screen using such simple commands as display.write() and display.clear(). The only tricky parts of this library were the need to call display.display() after every change of what should appear on the screen. This made it confusing at first when what I expected to show up wasn't showing up. However, ironing out that little detail allowed me to use the library to show the messages I needed to, as well as to be able to control the size and screen position of the text.
+
+I also made use of SoftwareSerial, one of Arduino's built-in libraries. The purpose of this library was to allow the Bluetooth module to act on a pair of pins that were free of pins 0 and 1, to allow for Serial monitor debugging and interfacing. While most of this occurred early on in the project, SoftwareSerial was maintained for its speed and reliability.
