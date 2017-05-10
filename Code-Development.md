@@ -20,4 +20,6 @@ Inside of the states, the displayTime() and displayNotification() methods are ca
 
 ## Libraries Used
 
-As mentioned elsewhere in this wiki, I made use of Adafruit's library for the OLED screen. This library is called 
+As mentioned elsewhere in this wiki, I made use of Adafruit's library for the OLED screen. This library is called Adafruit_SSD1306. Also needing to be included to allow the usage of this library was Adafruit_GFX. Arduino's built-in Wire and SPI libraries were needed as well in order for the Adafruit_SSD1306 library to function.
+
+This library allowed me to interface with the 
